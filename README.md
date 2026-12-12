@@ -1,20 +1,25 @@
-# Typing Master Project
+# Typing Master
 
-This is a basic typing test website made with HTML, CSS, and JavaScript.
+A browser-based typing application developed as a university project.
 
-## How to Set Up
+## Features
 
-1. Download or clone this repository:
-```bash
-   git clone https://github.com/your-username/your-repo-name.git
-```
+- Typing tests
+- Test results
+- User interface for registration and login
 
-2. Open the folder in Visual Studio Code.
+## Technology
 
-## How to Run
+- HTML
+- CSS
+- JavaScript
 
-There is no need to install anything.
+## Run locally
 
-Just right-click on `index.html` and select **"Open with Live Server"** — it will open in your browser.
+    git clone https://github.com/KingChocoLate/i3_typing_master.git
 
-If you don’t have Live Server, install the "Live Server" extension in VS Code from the Extensions tab.
+    cd i3_typing_master
+
+    python3 -m http.server 8000 --bind 127.0.0.1
+
+Open http://127.0.0.1:8000 in a browser.
